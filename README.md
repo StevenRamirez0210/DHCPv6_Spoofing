@@ -34,3 +34,6 @@ Para evitar que estos nos pueda pasar lo que podemos hacer es lo siguiente :
   - Deshactivar DHCPv6 si no se usa
   - Habilitar SMB Signing (Firma SMB):
   - Reealizar DHCPv6 snooping
+
+Enlace del video de demostracion : 
+https://youtu.be/3kGR0HbCHzU
